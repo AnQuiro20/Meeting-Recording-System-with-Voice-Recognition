@@ -40,8 +40,8 @@ pip install SpeechRecognition
 1. Clonar el repositorio:
 
 ```bash
-git clone https://github.com/AnQuiro20/Sistema-de-Registro-de-Reuniones-con-Reconocimiento-de-Voz
-cd Sistema de Registro de Reuniones con Reconocimiento de Voz
+git clone https://github.com/AnQuiro20/Meeting-Recording-System-with-Voice-Recognition
+cd Meeting Recording System with Voice Recognition
 ```
 
 2. Instalar dependencias:
